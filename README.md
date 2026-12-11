@@ -15,4 +15,4 @@ I build models in Python and MATLAB and software that makes messy data easier to
 - **Web and integrations** · [Class Hub](projects/class-hub/README.md) · [OUTTHERE](projects/outthere/README.md) · [MacroTexter](projects/macrotexter/README.md) · [Nutrition MCP](projects/nutrition-mcp/README.md)
 - **iOS prototypes** · [Screen Time](projects/screen-time/README.md) · [FlowPrep](projects/quant-prep/README.md) · [Flocky](projects/flocky/README.md) · [Christ Reader](projects/christ-reader/README.md)
 
-Each project has an illustrated write-up. Source repositories are private.
+Source repositories are private.

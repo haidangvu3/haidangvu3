@@ -6,10 +6,6 @@
 
 Course information lives in two places. Canvas has the official assignment and GroupMe often has the update students are trying to find. Class Hub brings both into a course-specific view without making the student search the two services separately.
 
-![Class Hub mock interface with an assignment digest and an answer linked to a Canvas announcement and a GroupMe message.](overview.svg)
-
-*Illustrated interface with fictional class content.*
-
 ## How it works
 
 After selecting a course and the relevant chat groups, the user runs a sync. The app collects assignments, announcements, file references, and recent messages, then stores them in a local SQLite database. A rules-based score helps bring time-sensitive material into a per-course digest.

@@ -6,9 +6,9 @@
 
 FlowPrep started as separate mental-math and number-sequence trainers and now combines them in one SwiftUI app. It is built around a short feedback loop: practice a skill, take a timed set, and review the types of questions that cost points.
 
-![FlowPrep mock screens showing a mental-math question, exam progress without a live score and a review by question family.](overview.svg)
+![FlowPrep’s app icon from the native project](project.webp)
 
-*Illustrated interface with sample questions and fictional scores.*
+*App icon from the SwiftUI build.*
 
 ## Practice and exam modes
 

@@ -6,9 +6,9 @@
 
 Students often find out about an event after it happened because the details were spread across calendars, flyers, and group chats. OUTTHERE tests a time-first feed that answers a smaller question: what can I go to now, today, or later this week?
 
-![An example OUTTHERE feed grouped by time and a companion event-detail screen with host, venue and save action.](overview.svg)
+![Discover and event detail screens from the actual OUTTHERE build](project.webp)
 
-*Illustrated interface with fictional events.*
+*Build screenshots using the app’s preview event listings.*
 
 ## Discovery and event details
 

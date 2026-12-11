@@ -6,9 +6,9 @@
 
 This research explores what happens when you know part of a system’s governing equations and want to learn the remaining behavior from data. I use Python and MATLAB to work through a published hybrid-modeling approach and examine how different models behave over time.
 
-![A conceptual time-series plot with a reference trajectory and two candidate trajectories. The shapes illustrate comparison over time rather than research results.](overview.svg)
+![Original plot comparing reference and predicted trajectories for three simulation inputs](project.webp)
 
-*Conceptual curves only. No research data or performance ranking is shown.*
+*Model output from the project’s full-trajectory evaluation.*
 
 ## Model comparison
 
@@ -20,7 +20,7 @@ A correction that looks good for one prediction can behave differently when the 
 
 ## Research scope
 
-The public overview describes the evaluation approach. The curves above are illustrative and carry no experimental values.
+The figure compares full trajectories from reference and candidate models under three simulated inputs.
 
 [Published hybrid-modeling paper](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008472)
 

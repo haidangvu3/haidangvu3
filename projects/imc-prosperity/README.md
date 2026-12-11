@@ -6,9 +6,9 @@
 
 IMC Prosperity 4 is a team competition where students write trading algorithms for simulated markets. I worked on Python strategy iterations and used backtests and round logs to understand how the strategies behaved after orders turned into fills and positions.
 
-![Four stages of the trading workflow from round data through strategy rules, a simulated replay and review of fills, inventory and profit and loss.](overview.svg)
+![Original histogram of Velvetfruit Extract mid-prices in the IMC simulation](project.webp)
 
-*Workflow schematic. Competition orders and logs are private.*
+*Original analysis output showing one simulated product’s mid-price distribution.*
 
 ## Research workflow
 

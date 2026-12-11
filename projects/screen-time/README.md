@@ -6,9 +6,9 @@
 
 This native iOS prototype gives someone a way to set app-specific limits and pause enforcement for a fixed window. It started as a React Native prototype and was rebuilt in SwiftUI to work directly with Apple’s Screen Time frameworks.
 
-![Sample Screen Time view beside the three enforcement states: daily limit, temporary pause and shield restored.](overview.svg)
+![The Today and Apps tabs as rendered in the Screen Time iOS app](project.webp)
 
-*Illustrated interface and enforcement states.*
+*Simulator screenshots from the Screen Time project.*
 
 ## Picking and monitoring apps
 

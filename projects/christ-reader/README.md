@@ -6,9 +6,9 @@
 
 Christ Reader is a bedtime audio prototype for families. It combines a short Scripture-rooted story catalog with a quiet player and a caregiver-controlled listening mode.
 
-![An example bedtime audiobook player beside caregiver settings for approvals, Kid Mode and a sleep timer.](overview.svg)
+![The cover art for The Shepherd Who Stays bundled with Christ Reader](project.webp)
 
-*Illustrated player and caregiver controls.*
+*Artwork bundled with the playable narration in the app.*
 
 ## The bedtime flow
 

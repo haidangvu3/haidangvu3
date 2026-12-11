@@ -6,10 +6,6 @@
 
 MacroTexter experiments with logging food and weight in a text conversation. Someone can enter a meal, send a correction, or ask what is left for the day without navigating several screens.
 
-![A fictional meal text and reply beside three processing steps: receive, resolve and record once.](overview.svg)
-
-*Illustrative messages and storage flow. No personal nutrition data.*
-
 ## Message to recorded entry
 
 Incoming messages enter a durable Postgres inbox. Simple requests such as a weigh-in, daily totals, or a saved meal take deterministic paths. Ambiguous food descriptions use a bounded model step to interpret the text and look up a candidate food and serving before the app calculates totals from stored values.

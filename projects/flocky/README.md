@@ -6,9 +6,9 @@
 
 Flocky helps someone look up public information for a place they care about. The person chooses a location and search radius, then sees a report organized by source, with a route back to the original publisher.
 
-![Neutral map mockup with a selected search radius beside a report distinguishing zero results, no coverage and source unavailable.](overview.svg)
+![Flocky’s green shield app icon from the native project](project.webp)
 
-*Illustrated report for a fictional area.*
+*App icon from the SwiftUI build.*
 
 ## From place search to report
 
