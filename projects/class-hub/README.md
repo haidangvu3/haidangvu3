@@ -5,6 +5,10 @@
 **Single-user web prototype** · Next.js · TypeScript · SQLite · Canvas and GroupMe integrations
 
 Course information lives in two places. Canvas has the official assignment and GroupMe often has the update students are trying to find. Class Hub brings both into a course-specific view without making the student search the two services separately.
+![Class Hub dashboard with sample course cards, deadlines, and announcements](project.webp)
+
+*Original dashboard components rendered locally with sample course data.*
+
 
 ## How it works
 

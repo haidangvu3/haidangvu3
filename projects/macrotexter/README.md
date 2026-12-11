@@ -5,6 +5,10 @@
 **Messaging and nutrition prototype** · Next.js · TypeScript · Postgres · Linq
 
 MacroTexter experiments with logging food and weight in a text conversation. Someone can enter a meal, send a correction, or ask what is left for the day without navigating several screens.
+![MacroTexter landing page showing its built-in example text conversation](project.webp)
+
+*The project’s landing page rendered locally, including its built-in message demo.*
+
 
 ## Message to recorded entry
 

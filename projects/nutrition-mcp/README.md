@@ -5,6 +5,10 @@
 **Integration adaptation** · TypeScript · Model Context Protocol · Node.js tests
 
 This project adapts an existing Bevel Model Context Protocol integration. I focused on the tool interface and response schema so an AI client could work with selected nutrition information without receiving the full underlying health records.
+![Nutrition MCP test run with ten passing fixture checks](project.webp)
+
+*Output from the nutrition fixture suite. All ten checks passed.*
+
 
 ## What the integration exposes
 

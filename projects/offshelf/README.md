@@ -5,6 +5,10 @@
 **Inventory reconciliation prototype** · TypeScript · React · Next.js · Excel
 
 An ended eBay listing can mean there is stock to relist, or it can reflect an item that already sold. Offshelf cross-checks listing exports against an inventory spreadsheet and surfaces which discrepancies an operator should review first.
+![An actual Offshelf audit output with demo inventory and listing findings](project.webp)
+
+*Results from Offshelf’s audit engine running on its bundled demo records.*
+
 
 ## From spreadsheets to an audit
 
